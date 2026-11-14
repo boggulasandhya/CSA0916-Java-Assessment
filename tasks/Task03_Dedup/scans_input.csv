@@ -1,0 +1,10 @@
+# Sample Scans Input for Q3 Event Attendance De-duplication
+# GateID, RegistrationNumber, StudentName
+Gate-1,192311001,Arun
+Gate-2,192311002,Divya
+Gate-3,192311001,Arun
+Gate-1,192311003,Rahul
+Gate-4,192311002,Divya
+Gate-2,192311004,Sneha
+Gate-3,192311005,Karthik
+Gate-1,192311001,Arun
