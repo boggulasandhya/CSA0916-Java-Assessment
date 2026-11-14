@@ -1,0 +1,25 @@
+# Compiled class files
+bin/
+out/
+target/
+*.class
+
+# Package artifacts
+*.jar
+*.war
+*.ear
+
+# Logs and temp files
+*.log
+scratch/
+.system_generated/
+
+# OS and IDE files
+.DS_Store
+Thumbs.db
+.idea/
+*.iml
+.vscode/
+.settings/
+.project
+.classpath
