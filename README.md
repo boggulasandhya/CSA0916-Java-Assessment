@@ -1,9 +1,8 @@
 # ASSIGNMENT 2: ADVANCED STRINGS AND COLLECTIONS (CO2)
 **Course:** Programming in Java (CO2 Coverage: Sessions 15–26)  
-**Student Name:** `[Your Full Name]`  
-**Register Number:** `[Your Register Number]`  
-**Repository Name:** `CSA09-[RegisterNumber]-Assignment2`  
-**GitHub Repository Link:** `https://github.com/[YourUsername]/CSA09-[RegisterNumber]-Assignment2`  
+**Student Name:** B Sandhya
+**Register Number:** 192311292
+**GitHub Repository Link:** https://github.com/boggulasandhya/CSA0916-Java-Assessment
 **Java Version Required:** Java 17 LTS / Java 21 LTS  
 **Operating System Tested:** Windows 10/11 x64 (Compatible with Linux / macOS)  
 
